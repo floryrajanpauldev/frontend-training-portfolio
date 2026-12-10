@@ -21,5 +21,3 @@ I have also conducted React training sessions within my team, covering fundament
 ### Purpose
 
 The goal of this repository is to demonstrate my practical understanding of modern frontend development, my commitment to continuous learning, and my experience sharing technical knowledge with other developers.
-
-Feel free to explore the materials and sample projects!
